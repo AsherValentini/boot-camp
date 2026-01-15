@@ -1,0 +1,3 @@
+/home/asher/boot-camp/build/CMakeFiles/prog.dir
+/home/asher/boot-camp/build/CMakeFiles/edit_cache.dir
+/home/asher/boot-camp/build/CMakeFiles/rebuild_cache.dir
